@@ -1,0 +1,13 @@
+[
+    {
+      "id": 1,
+      "title": "Test Song",
+      "artist": "Unknown Artist",
+      "album": "Demo Album",
+      "genre": "Pop",
+      "duration": "3:20",
+      "coverUrl": "assets/images/test.webp",
+      "audioUrl": "assets/songs/test.mp3"
+    }
+  ]
+  

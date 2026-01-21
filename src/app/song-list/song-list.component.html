@@ -1,0 +1,17 @@
+<h1>Trending Songs</h1>
+
+<div *ngFor="let song of songs">
+  <h3>{{ song.title }}</h3>
+  <p>{{ song.artist }}</p>
+  <img [src]="song.coverUrl" width="200">
+  <br>
+  <button (click)="playSong(song)">Play</button>
+  <button mat-raised-button color="primary" (click)="playSong(song)">
+    ▶ Play
+  </button>
+  
+  <hr>
+</div>
+
+
+  

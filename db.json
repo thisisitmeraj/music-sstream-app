@@ -1,0 +1,12 @@
+{
+    "songs": [
+      {
+        "id": 1,
+        "title": "Test Song",
+        "artist": "Unknown Artist",
+        "imageUrl": "assets/images/test.webp",
+        "audioUrl": "assets/songs/test.mp3"
+      }
+    ]
+  }
+  

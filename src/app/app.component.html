@@ -1,0 +1,17 @@
+<div class="app-container">
+  <app-navbar></app-navbar>
+
+  <div class="main-layout">
+    <aside class="sidebar">
+      <h2>Library</h2>
+      <a routerLink="/songs">🎵 Songs</a>
+      <a routerLink="/artists">🎤 Artists</a>
+      <a routerLink="/playlists">📁 Playlists</a>
+      <a routerLink="/now-playing">▶️ Now Playing</a>
+    </aside>
+
+    <main class="content">
+      <router-outlet></router-outlet>
+    </main>
+  </div>
+</div>

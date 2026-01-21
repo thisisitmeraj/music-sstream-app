@@ -19,12 +19,11 @@
             ],
             "tsConfig": "tsconfig.app.json",
             "assets": [
-              {
-                "glob": "**/*",
-                "input": "public"
-              }
+              "src/favicon.ico",
+              "src/assets"
             ],
             "styles": [
+              "src/custom-theme.scss",
               "src/styles.css"
             ]
           },
@@ -50,20 +49,15 @@
               "sourceMap": true
             }
           },
-          "defaultConfiguration": "production"
+          "defaultConfiguration": "development"
         },
         "serve": {
           "builder": "@angular/build:dev-server",
-          "configurations": {
-            "production": {
-              "buildTarget": "music-stream-app:build:production"
-            },
-            "development": {
-              "buildTarget": "music-stream-app:build:development"
-            }
-          },
-          "defaultConfiguration": "development"
-        },
+          "options": {
+          "buildTarget": "music-stream-app:build"
+        }
+}
+,
         "extract-i18n": {
           "builder": "@angular/build:extract-i18n"
         },
@@ -76,10 +70,8 @@
             ],
             "tsConfig": "tsconfig.spec.json",
             "assets": [
-              {
-                "glob": "**/*",
-                "input": "public"
-              }
+              "src/favicon.ico",
+              "src/assets"
             ],
             "styles": [
               "src/styles.css"
@@ -88,5 +80,8 @@
         }
       }
     }
+  },
+  "cli": {
+    "analytics": false
   }
 }
